@@ -1,0 +1,4 @@
+{
+  "carpet.rule.highPearlOptimization.name": "High pearl optimization",
+  "carpet.rule.highPearlOptimization.desc": "Replace pearl behavior when above height limit"
+}

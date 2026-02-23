@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.ly.ehs.carpet.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DistanceManagerMixin",
+    "ProjectileAccessor",
+    "ThrowableProjectileAccessor",
+    "ThrownEnderpearlAccessor",
+    "ThrownEnderpearlMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
