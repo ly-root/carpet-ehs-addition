@@ -1,8 +1,8 @@
 # Carpet EHS Addition
 
-Carpet EHS Addition 是一个基于 [Fabric](https://fabricmc.net/) 的 Minecraft 服务器端 Mod，用来为 [Carpet](https://github.com/gnembon/fabric-carpet) 提供额外的规则和优化。
+Carpet EHS Addition 是一个基于 [Fabric](https://fabricmc.net/) 的 Minecraft 服务端 Mod，用来提供额外的规则和优化。
 
-> 支持 Minecraft 版本：1.21.1  
+> 支持 Minecraft 版本：1.21.11  
 > 依赖：Fabric Loader、Fabric API、Fabric Carpet
 
 ---
